@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "observedAt": "2025-01-01T00:00:00.000Z",
+  "services": [
+    {
+      "id": "example-web",
+      "status": "active"
+    },
+    {
+      "id": "example-worker",
+      "status": "failed"
+    }
+  ]
+}

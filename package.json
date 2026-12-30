@@ -1,0 +1,19 @@
+{
+  "name": "bounded-host-mcp",
+  "version": "0.1.0-candidate.1",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.24.0 <25"
+  },
+  "scripts": {
+    "test:core": "node --test test/core.test.mjs",
+    "test": "node --test test/*.test.mjs",
+    "start": "node src/main.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  }
+}

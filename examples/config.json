@@ -1,0 +1,8 @@
+{
+  "services": [
+    "example-web",
+    "example-worker"
+  ],
+  "snapshotFile": "/example-only/snapshot.json",
+  "maxAgeSeconds": 120
+}
